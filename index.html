@@ -33,7 +33,8 @@ button.on{background:#6b4f3a;color:#fff;border-color:#6b4f3a}
 .shot{margin-top:10px;font-size:12px;color:#8a7a68}
 .hint{color:#a08e78}
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
-.shot-img{width:100%;height:150px;object-fit:cover;border:1px solid #eadfce;border-radius:8px;display:block}
+.shot-img{width:100%;height:230px;object-fit:contain;border:1px solid #eadfce;border-radius:8px;display:block;background:#f7f1e8;cursor:zoom-in;transition:transform .16s ease,box-shadow .16s ease}
+.shot-img:hover{transform:scale(1.55);box-shadow:0 8px 24px rgba(43,35,32,.28);position:relative;z-index:20}
 
 .tpl{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 4px}
 .tpl th{background:#6b4f3a;color:#fff;padding:6px 8px;text-align:left;font-weight:600}
@@ -65,11 +66,16 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
  .grid{grid-template-columns:1fr 1fr}
  .card{page-break-inside:avoid}
 }
+</style><style>
+.lightbox{position:fixed;inset:0;background:rgba(25,18,12,.88);display:none;align-items:center;justify-content:center;z-index:999;padding:24px}
+.lightbox.show{display:flex}
+.lightbox img{max-width:94vw;max-height:90vh;object-fit:contain;border-radius:10px;background:#fff}
+.lightbox .close{position:absolute;top:16px;right:24px;color:#fff;font-size:32px;line-height:1;cursor:pointer}
 </style></head><body>
 <header>
   <h1>乐纯 × 态淳爆款逻辑 · 脚本合集（60 条）+ 视频案例（74 条）</h1>
   <div class="sub">数据源：态淳点赞 Top50 + 销售额 Top49（74 条去重）｜基准：态淳 45–60 秒通用模板｜品牌植入：乐纯 B 端 / 盒马 / 切果NOW 同款</div>
-  <div class="meta">输出：jojo　｜　已插入参考文档截图　｜　用途：团队评审 + 达人拍摄参考　｜　更新：2026-12-21 18:56</div>
+  <div class="meta">输出：jojo　｜　已插入参考文档截图　｜　用途：团队评审 + 达人拍摄参考　｜　更新：2026-12-21 19:00</div>
   <div class="nav"><a href="#compliance">合规模板</a><a href="#scripts">60 条脚本</a><a href="#cases">视频案例</a></div>
 </header>
 <div class="main">
@@ -1994,5 +2000,23 @@ document.querySelectorAll('button[data-cf]').forEach(function(b){
 });
 caseApply();
 apply();
+</script>
+<div class="lightbox" id="lightbox"><span class="close">×</span><img alt=""></div>
+<script>
+(function(){
+  var lb=document.getElementById('lightbox'), lbimg=lb.querySelector('img');
+  function srcOf(el){
+    if(el.tagName==='IMG') return el.currentSrc||el.src;
+    var bg=getComputedStyle(el).backgroundImage||'';
+    var m=bg.match(/url\(["']?(.*?)["']?\)/);
+    return m?m[1]:'';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.shot-img');
+    if(el){var s=srcOf(el); if(s){lbimg.src=s; lb.classList.add('show');} return;}
+    if(e.target.closest('.lightbox')) lb.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') lb.classList.remove('show');});
+})();
 </script>
 </body></html>
