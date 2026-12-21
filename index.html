@@ -71,11 +71,24 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
 .lightbox.show{display:flex}
 .lightbox img{max-width:94vw;max-height:90vh;object-fit:contain;border-radius:10px;background:#fff}
 .lightbox .close{position:absolute;top:16px;right:24px;color:#fff;font-size:32px;line-height:1;cursor:pointer}
-</style></head><body>
+</style><style>
+.ms-block{{margin:10px 0 6px}}
+.ms-block h3{{font-size:14px;color:#6b4f3a;margin:12px 0 6px}}
+.ms-opts{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}}
+.ms-opt{{display:flex;align-items:flex-start;gap:8px;background:#fbf8f3;border:1px solid #eadfce;border-radius:8px;padding:7px 9px;font-size:12.5px;color:#2b2320;cursor:pointer;line-height:1.45}}
+.ms-opt:hover{{background:#f4ebdd}}
+.ms-opt input{{margin-top:2px;flex:none}}
+.ms-code{{font-weight:700;color:#8a6a4f;flex:none}}
+.ms-actions{{display:flex;gap:8px;align-items:center;margin:14px 0 8px;flex-wrap:wrap}}
+.ms-presets{{display:flex;gap:6px;flex-wrap:wrap}}
+.ms-preset{{font-size:12px;padding:5px 9px;border-radius:999px}}
+.ms-out{{background:#fbf8f3;border-left:3px solid #c89b5a;border-radius:8px;padding:12px 14px;font-size:15px;line-height:1.7;min-height:54px}}
+.ms-meta{{color:#8a7a68;font-size:12px;margin-top:6px}}
+</style></head></head><body>
 <header>
   <h1>乐纯 × 态淳爆款逻辑 · 脚本合集（60 条）+ 视频案例（74 条）</h1>
   <div class="sub">数据源：态淳点赞 Top50 + 销售额 Top49（74 条去重）｜基准：态淳 45–60 秒通用模板｜品牌植入：乐纯 B 端 / 盒马 / 切果NOW 同款</div>
-  <div class="meta">输出：jojo　｜　已插入参考文档截图　｜　用途：团队评审 + 达人拍摄参考　｜　更新：2026-12-21 19:01</div>
+  <div class="meta">输出：jojo　｜　已插入参考文档截图　｜　用途：团队评审 + 达人拍摄参考　｜　更新：2026-12-21 19:27</div>
   <div class="nav"><a href="#compliance">合规模板</a><a href="#scripts">60 条脚本</a><a href="#cases">视频案例</a></div>
 </header>
 <div class="main">
@@ -85,7 +98,7 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
       <span class="chip">服务切果NOW等B端</span><span class="chip">盒马同款</span>
       <span class="chip">干噎酸奶的品牌</span><span class="chip">切果NOW同款干噎</span>
     </div>
-    <p style="margin:10px 0 0;color:#6b5b4a;font-size:13px">脚本在“态淳表达基线”上加入以上差异点；涉及“十二年/四倍/10g”等表述按品牌方确认口径使用，不在脚本中扩大解释。</p>
+    <p style="margin:10px 0 0;color:#6b5b4a;font-size:13px">脚本在“态淳表达基线”上加入以上差异点；涉及“四倍/10g”等表述按品牌方确认口径使用，不在脚本中扩大解释。</p>
   </div>
   <div class="panel" id="compliance">
     <h2>禁用词与拍摄禁区</h2>
@@ -100,7 +113,7 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
 <thead><tr><th>段落</th><th>合规话术</th><th>画面</th></tr></thead>
 <tbody>
 <tr><td>钩子 0–3s</td><td>先别划走，这不是酸奶糊，是一整块。</td><td>整块倒出 / 挖一大勺</td></tr>
-<tr><td>产品 3–25s</td><td>倒出来一整块，刀切没有气孔，空口吃像奶酪，还能嚼。乐纯干噎酸奶，十二年滤乳清。</td><td>断面 / 空口吃 / 配料表</td></tr>
+<tr><td>产品 3–25s</td><td>倒出来一整块，刀切没有气孔，空口吃像奶酪，还能嚼。乐纯干噎酸奶。</td><td>断面 / 空口吃 / 配料表</td></tr>
 <tr><td>性价比 25–45s</td><td>一盒 500g 能切 6 片，一片不到 3 块；一桶能出几十份。</td><td>称重 / 价签 / 份数</td></tr>
 <tr><td>引导 45–55s</td><td>左下角，500g/1kg，顺丰。</td><td>举盒 / 指购物车</td></tr>
 </tbody></table>
@@ -117,7 +130,67 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
 <p class="hint">原则：讲口感、质地、风味、成分事实、真实体验，不上升功效。</p>
 
   </div>
-  <h2 class="sec">60 条脚本</h2>
+  
+  <div class="panel" id="master">
+    <h2>整合版脚本（一页选句）</h2>
+    <p class="hint">从下面 60 条里选句拼成一条；已删去品牌历史句和挑口味类引导。默认已选好一组，可连续改选。</p>
+    <div class="ms-block"><h3>① 钩子 <span class="hint">（单选，1 句）</span></h3><div class="ms-opts"><label class="ms-opt"><input type="radio" name="ms_hook" value="先别划走，这不是酸奶糊，是一整块。" checked><span class="ms-code">H1</span>先别划走，这不是酸奶糊，是一整块。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="这把子真的给我吃爽了！又划算又好吃。"><span class="ms-code">H2</span>这把子真的给我吃爽了！又划算又好吃。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="有没有人爱吃这种干噎像石膏一样的酸奶？"><span class="ms-code">H3</span>有没有人爱吃这种干噎像石膏一样的酸奶？</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="为什么切果NOW的酸奶膏，用的都是乐纯？"><span class="ms-code">H4</span>为什么切果NOW的酸奶膏，用的都是乐纯？</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="分享个宝藏：巨干！巨噎！巨便宜！"><span class="ms-code">H5</span>分享个宝藏：巨干！巨噎！巨便宜！</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="办公室下午茶，别再点奶茶了。"><span class="ms-code">H6</span>办公室下午茶，别再点奶茶了。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="今年平安夜，送这个比送苹果强。"><span class="ms-code">H7</span>今年平安夜，送这个比送苹果强。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="很多水果店、蛋糕店，用的就是这个。"><span class="ms-code">H8</span>很多水果店、蛋糕店，用的就是这个。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="盒马同款、切果NOW同款干噎。"><span class="ms-code">H9</span>盒马同款、切果NOW同款干噎。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="一大桶，怎么吃都不心疼。"><span class="ms-code">H10</span>一大桶，怎么吃都不心疼。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="怕酸、怕稀、怕烧心的，先别划走。"><span class="ms-code">H11</span>怕酸、怕稀、怕烧心的，先别划走。</label>
+<label class="ms-opt"><input type="radio" name="ms_hook" value="我先说价格：一桶能做12份。"><span class="ms-code">H12</span>我先说价格：一桶能做12份。</label></div></div>
+    <div class="ms-block"><h3>② 产品介绍 <span class="hint">（按目标时长选）</span></h3><div class="ms-opts"><label class="ms-opt"><input type="checkbox" class="ms_prod" value="倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。" checked><span class="ms-code">P1</span>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。" checked><span class="ms-code">P2</span>水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。" checked><span class="ms-code">P3</span>门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="不酸、不水、不烧心，空口吃或者抹吐司都行。" checked><span class="ms-code">P4</span>不酸、不水、不烧心，空口吃或者抹吐司都行。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。"><span class="ms-code">P5</span>切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="一勺挖到底，水果、酸奶、果肉三层，口感很扎实。"><span class="ms-code">P6</span>一勺挖到底，水果、酸奶、果肉三层，口感很扎实。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="整块能切片，抹吐司、夹水果、做酸奶碗都可以。"><span class="ms-code">P7</span>整块能切片，抹吐司、夹水果、做酸奶碗都可以。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。"><span class="ms-code">P8</span>乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="乐纯干噎酸奶，B端切果NOW在用。"><span class="ms-code">P9</span>乐纯干噎酸奶，B端切果NOW在用。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。"><span class="ms-code">P10</span>乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="盒马同款、切果NOW同款干噎，都是这个。"><span class="ms-code">P11</span>盒马同款、切果NOW同款干噎，都是这个。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_prod" value="倒出来一整块，空口吃像奶酪。"><span class="ms-code">P12</span>倒出来一整块，空口吃像奶酪。</label></div></div>
+    <div class="ms-block"><h3>③ 性价比介绍 <span class="hint">（按目标时长选）</span></h3><div class="ms-opts"><label class="ms-opt"><input type="checkbox" class="ms_val" value="一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。" checked><span class="ms-code">V1</span>一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。" checked><span class="ms-code">V2</span>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。" checked><span class="ms-code">V3</span>一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="外卖点一碗切果NOW不便宜，在家复刻一碗更划算。" checked><span class="ms-code">V4</span>外卖点一碗切果NOW不便宜，在家复刻一碗更划算。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。"><span class="ms-code">V5</span>B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="一桶顶外面6杯，算下来一杯不到5块。"><span class="ms-code">V6</span>一桶顶外面6杯，算下来一杯不到5块。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="不用买贵的，这一桶够吃半个月，每天几块钱。"><span class="ms-code">V7</span>不用买贵的，这一桶够吃半个月，每天几块钱。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="500g一盒，早餐、下午茶都能用，一盒顶3杯。"><span class="ms-code">V8</span>500g一盒，早餐、下午茶都能用，一盒顶3杯。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="500g能切6片，一片3块。"><span class="ms-code">V9</span>500g能切6片，一片3块。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="1kg能做12份。"><span class="ms-code">V10</span>1kg能做12份。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="一盒能抹6片、做3杯。"><span class="ms-code">V11</span>一盒能抹6片、做3杯。</label>
+<label class="ms-opt"><input type="checkbox" class="ms_val" value="比外卖省一半。"><span class="ms-code">V12</span>比外卖省一半。</label></div></div>
+    <div class="ms-block"><h3>④ 下单引导 <span class="hint">（单选，1 句）</span></h3><div class="ms-opts"><label class="ms-opt"><input type="radio" name="ms_cta" value="左下角，500g/1kg，顺丰。" checked><span class="ms-code">C1</span>左下角，500g/1kg，顺丰。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="点击下方链接，顺便点个关注。"><span class="ms-code">C2</span>点击下方链接，顺便点个关注。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="想要同款的左下角，想学吃法的点个关注。"><span class="ms-code">C3</span>想要同款的左下角，想学吃法的点个关注。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="评论区打“酸奶”，我发你吃法。"><span class="ms-code">C4</span>评论区打“酸奶”，我发你吃法。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="收藏这条，左下角直接买。"><span class="ms-code">C5</span>收藏这条，左下角直接买。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="关注我，下条教你6种吃法。"><span class="ms-code">C6</span>关注我，下条教你6种吃法。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="今天下单，顺丰到家。"><span class="ms-code">C7</span>今天下单，顺丰到家。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="评论区见，同款在左下角。"><span class="ms-code">C8</span>评论区见，同款在左下角。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="点击下方链接，一桶起送。"><span class="ms-code">C9</span>点击下方链接，一桶起送。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="想摆摊的，评论区打“摆摊”。"><span class="ms-code">C10</span>想摆摊的，评论区打“摆摊”。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="左下角，先买一桶试试。"><span class="ms-code">C11</span>左下角，先买一桶试试。</label>
+<label class="ms-opt"><input type="radio" name="ms_cta" value="同款在左下角。"><span class="ms-code">C12</span>同款在左下角。</label><label class="ms-opt"><input type="radio" name="ms_cta" value=""><span class="ms-code">—</span>不加（8 秒纯钩子）</label></div></div>
+    <div class="ms-actions"><button id="msBtn">生成整合脚本</button><button id="msCopy">复制</button>
+      <span class="ms-presets"><button type="button" class="ms-preset" data-ms="8">8s 纯钩子</button><button type="button" class="ms-preset" data-ms="30">30s</button><button type="button" class="ms-preset" data-ms="45">45–50s</button><button type="button" class="ms-preset" data-ms="60">60–90s</button></span>
+      <span id="msMeta" class="hint"></span></div>
+    <div class="ms-out" id="msOut"></div>
+    <h3>时长组合建议</h3>
+    <table class="tpl"><thead><tr><th>时长</th><th>组合</th><th>选句建议</th><th>参考字数</th></tr></thead><tbody><tr><td>8s</td><td>钩子</td><td>单钩子约 3–4 秒；要到 8 秒加 1 句短产品</td><td>30–50</td></tr><tr><td>15s（补充）</td><td>钩子 + 产品 1 句 + 性价比 1 句 + 下单</td><td>1+1+1</td><td>70–100</td></tr><tr><td>30s（补充）</td><td>钩子 + 产品 2 句 + 性价比 2 句 + 下单</td><td>2+2+1</td><td>150–180</td></tr><tr><td>45–50s</td><td>钩子 + 产品 3–4 句 + 性价比 3–4 句 + 下单</td><td>只选产品/性价比一段会偏短；两段都上</td><td>250–300</td></tr><tr><td>60–90s</td><td>钩子 + 产品 6–7 句 + 性价比 6–7 句 + 下单</td><td>产品/性价比各选 6–7 句</td><td>380–450</td></tr></tbody></table>
+    <p class="hint">按 5.5 字/秒估算。45–50 秒的示例组合只选三段会偏短；想稳到 45–50 秒，建议用 45–60 秒四段齐全，或每段多选 1 句。</p>
+  </div>
+<h2 class="sec">60 条脚本</h2>
   <div class="filters" id="scripts">
     <button class="on" data-k="line" data-v="全部">全部线</button>
     <button data-k="line" data-v="点赞线">点赞线</button>
@@ -258,12 +331,12 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="badge est">约 7 秒</span>
         <span class="theme">吃法</span>
       </div>
-      <div class="full">今年平安夜，送这个比送苹果强。乐纯干噎酸奶。 一斤装更实惠。 左下角，选口味。</div>
+      <div class="full">今年平安夜，送这个比送苹果强。乐纯干噎酸奶。 一斤装更实惠。 左下角，买一桶。</div>
       <div class="parts">
         <div><b>钩子</b>今年平安夜，送这个比送苹果强。</div>
         <div><b>产品</b>乐纯干噎酸奶。</div>
         <div><b>性价比</b>一斤装更实惠。</div>
-        <div><b>引导</b>左下角，选口味。</div>
+        <div><b>引导</b>左下角，买一桶。</div>
       </div>
       <div class="shot">
         <b>画面建议</b>：夹水果 / 抹吐司（近景）；一镜到底　<span class="hint">（截图来自参考文档，发布前替换为乐纯与切果NOW实拍；悬停放大 / 点击看大图）</span>
@@ -275,13 +348,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L8-08</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">8秒</span>
-        <span class="badge est">约 8 秒</span>
+        <span class="badge est">约 7 秒</span>
         <span class="theme">场景</span>
       </div>
-      <div class="full">很多水果店、蛋糕店，用的就是这个。十二年滤乳清，四倍牛乳。 够吃半个月。 今天下单，顺丰。</div>
+      <div class="full">很多水果店、蛋糕店，用的就是这个。四倍牛乳。 够吃半个月。 今天下单，顺丰。</div>
       <div class="parts">
         <div><b>钩子</b>很多水果店、蛋糕店，用的就是这个。</div>
-        <div><b>产品</b>十二年滤乳清，四倍牛乳。</div>
+        <div><b>产品</b>四倍牛乳。</div>
         <div><b>性价比</b>够吃半个月。</div>
         <div><b>引导</b>今天下单，顺丰。</div>
       </div>
@@ -335,13 +408,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L45-01</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 58 秒</span>
+        <span class="badge est">约 57 秒</span>
         <span class="theme">质地</span>
       </div>
-      <div class="full">先别划走，这不是酸奶糊，是一整块。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。乐纯干噎酸奶，B端切果NOW在用。一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。办公室下午茶，别再点奶茶了，开盖就能吃。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。左下角，500g/1kg，顺丰。</div>
+      <div class="full">先别划走，这不是酸奶糊，是一整块。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。乐纯干噎酸奶，B端切果NOW在用。一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。办公室下午茶，别再点奶茶了，开盖就能吃。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。左下角，500g/1kg，顺丰。</div>
       <div class="parts">
         <div><b>钩子</b>先别划走，这不是酸奶糊，是一整块。</div>
-        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。</div>
+        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。</div>
         <div><b>性价比</b>一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。</div>
         <div><b>引导</b>左下角，500g/1kg，顺丰。</div>
       </div>
@@ -355,13 +428,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L45-02</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 58 秒</span>
+        <span class="badge est">约 57 秒</span>
         <span class="theme">口感</span>
       </div>
-      <div class="full">这把子真的给我吃爽了！又划算又好吃。乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。盒马同款、切果NOW同款干噎，不是普通酸奶。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。点击下方链接，顺便点个关注。</div>
+      <div class="full">这把子真的给我吃爽了！又划算又好吃。乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。盒马同款、切果NOW同款干噎，不是普通酸奶。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。点击下方链接，顺便点个关注。</div>
       <div class="parts">
         <div><b>钩子</b>这把子真的给我吃爽了！又划算又好吃。</div>
-        <div><b>产品</b>乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
+        <div><b>产品</b>乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
         <div><b>性价比</b>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。</div>
         <div><b>引导</b>点击下方链接，顺便点个关注。</div>
       </div>
@@ -478,12 +551,12 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="badge est">约 54 秒</span>
         <span class="theme">场景</span>
       </div>
-      <div class="full">很多水果店、蛋糕店，用的就是这个。盒马同款、切果NOW同款干噎，都是这个。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。500g一盒，早餐、下午茶都能用，一盒顶3杯。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。水果店、蛋糕店、酸奶店，后厨都在用这一桶。左下角，自己挑口味。</div>
+      <div class="full">很多水果店、蛋糕店，用的就是这个。盒马同款、切果NOW同款干噎，都是这个。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。500g一盒，早餐、下午茶都能用，一盒顶3杯。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。水果店、蛋糕店、酸奶店，后厨都在用这一桶。左下角，买一桶试试。</div>
       <div class="parts">
         <div><b>钩子</b>很多水果店、蛋糕店，用的就是这个。</div>
         <div><b>产品</b>盒马同款、切果NOW同款干噎，都是这个。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。</div>
         <div><b>性价比</b>500g一盒，早餐、下午茶都能用，一盒顶3杯。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。</div>
-        <div><b>引导</b>左下角，自己挑口味。</div>
+        <div><b>引导</b>左下角，买一桶试试。</div>
       </div>
       <div class="shot">
         <b>画面建议</b>：办公室 / 下午茶桌面（中景）　<span class="hint">（截图来自参考文档，发布前替换为乐纯与切果NOW实拍；悬停放大 / 点击看大图）</span>
@@ -515,13 +588,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L45-10</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 55 秒</span>
+        <span class="badge est">约 53 秒</span>
         <span class="theme">复购</span>
       </div>
-      <div class="full">一大桶，怎么吃都不心疼。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。盒马同款、切果NOW同款，用的都是乐纯。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。摆摊的、开水果店的，这个能帮你算账。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。点个关注，同款在左下角。</div>
+      <div class="full">一大桶，怎么吃都不心疼。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。盒马同款、切果NOW同款，用的都是乐纯。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。摆摊的、开水果店的，这个能帮你算账。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。点个关注，同款在左下角。</div>
       <div class="parts">
         <div><b>钩子</b>一大桶，怎么吃都不心疼。</div>
-        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
+        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
         <div><b>性价比</b>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。</div>
         <div><b>引导</b>点个关注，同款在左下角。</div>
       </div>
@@ -555,13 +628,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L60-02</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 71 秒</span>
+        <span class="badge est">约 70 秒</span>
         <span class="theme">口感</span>
       </div>
-      <div class="full">这把子真的给我吃爽了！又划算又好吃。乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。 切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。今年平安夜，送这个比送苹果强。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。吃起来像奶酪，没吃过的可以先来一桶试试。想吃甜又怕腻的，来一勺这个，解馋又顶饱。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。500g一盒，早餐、下午茶都能用，一盒顶3杯。乐纯干噎酸奶，B端切果NOW在用。摆摊的、开水果店的，这个能帮你算账。想要同款的左下角，想学吃法的点个关注。</div>
+      <div class="full">这把子真的给我吃爽了！又划算又好吃。乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。 切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。今年平安夜，送这个比送苹果强。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。吃起来像奶酪，没吃过的可以先来一桶试试。想吃甜又怕腻的，来一勺这个，解馋又顶饱。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。500g一盒，早餐、下午茶都能用，一盒顶3杯。乐纯干噎酸奶，B端切果NOW在用。摆摊的、开水果店的，这个能帮你算账。想要同款的左下角，想学吃法的点个关注。</div>
       <div class="parts">
         <div><b>钩子</b>这把子真的给我吃爽了！又划算又好吃。</div>
-        <div><b>产品</b>乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。 切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。</div>
+        <div><b>产品</b>乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。 切果NOW同款干噎酸奶，在家也能复刻同款酸奶膏。</div>
         <div><b>性价比</b>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。</div>
         <div><b>引导</b>想要同款的左下角，想学吃法的点个关注。</div>
       </div>
@@ -658,12 +731,12 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="badge est">约 67 秒</span>
         <span class="theme">吃法</span>
       </div>
-      <div class="full">今年平安夜，送这个比送苹果强。乐纯干噎酸奶，B端像切果NOW在用。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。不用买贵的，这一桶够吃半个月，每天几块钱。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。我已经回购第三桶了，家里冰箱常备。B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。乐纯干噎酸奶，B端切果NOW在用。今年平安夜，送这个比送苹果强。左下角，自己挑口味。</div>
+      <div class="full">今年平安夜，送这个比送苹果强。乐纯干噎酸奶，B端像切果NOW在用。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。宿舍党、轻食党，想吃甜又不想太腻，就吃这个。不用买贵的，这一桶够吃半个月，每天几块钱。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。早上来不及做饭，一勺酸奶一片吐司，5 分钟搞定。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。我已经回购第三桶了，家里冰箱常备。B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。乐纯干噎酸奶，B端切果NOW在用。今年平安夜，送这个比送苹果强。左下角，买一桶试试。</div>
       <div class="parts">
         <div><b>钩子</b>今年平安夜，送这个比送苹果强。</div>
         <div><b>产品</b>乐纯干噎酸奶，B端像切果NOW在用。 一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。</div>
         <div><b>性价比</b>不用买贵的，这一桶够吃半个月，每天几块钱。 一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。</div>
-        <div><b>引导</b>左下角，自己挑口味。</div>
+        <div><b>引导</b>左下角，买一桶试试。</div>
       </div>
       <div class="shot">
         <b>画面建议</b>：夹水果 / 抹吐司（近景）　<span class="hint">（截图来自参考文档，发布前替换为乐纯与切果NOW实拍；悬停放大 / 点击看大图）</span>
@@ -675,13 +748,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L60-08</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 68 秒</span>
+        <span class="badge est">约 67 秒</span>
         <span class="theme">场景</span>
       </div>
-      <div class="full">很多水果店、蛋糕店，用的就是这个。盒马同款、切果NOW同款干噎，都是这个。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。今年平安夜，送这个比送苹果强。500g一盒，早餐、下午茶都能用，一盒顶3杯。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。上次买了一桶，这次直接囤两桶。一桶顶外面6杯，算下来一杯不到5块。盒马同款、切果NOW同款干噎，不是普通酸奶。摆摊的、开水果店的，这个能帮你算账。评论区见，同款在左下角。</div>
+      <div class="full">很多水果店、蛋糕店，用的就是这个。盒马同款、切果NOW同款干噎，都是这个。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。今年平安夜，送这个比送苹果强。500g一盒，早餐、下午茶都能用，一盒顶3杯。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。上次买了一桶，这次直接囤两桶。一桶顶外面6杯，算下来一杯不到5块。盒马同款、切果NOW同款干噎，不是普通酸奶。摆摊的、开水果店的，这个能帮你算账。评论区见，同款在左下角。</div>
       <div class="parts">
         <div><b>钩子</b>很多水果店、蛋糕店，用的就是这个。</div>
-        <div><b>产品</b>盒马同款、切果NOW同款干噎，都是这个。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
+        <div><b>产品</b>盒马同款、切果NOW同款干噎，都是这个。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
         <div><b>性价比</b>500g一盒，早餐、下午茶都能用，一盒顶3杯。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。</div>
         <div><b>引导</b>评论区见，同款在左下角。</div>
       </div>
@@ -715,13 +788,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">L60-10</span>
         <span class="badge l">点赞线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 73 秒</span>
+        <span class="badge est">约 71 秒</span>
         <span class="theme">复购</span>
       </div>
-      <div class="full">一大桶，怎么吃都不心疼。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯干噎酸奶，B端切果NOW在用。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。500g一盒，早餐、下午茶都能用，一盒顶3杯。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。水果店、蛋糕店、酸奶店，后厨都在用这个。左下角，500g/1kg，顺丰。</div>
+      <div class="full">一大桶，怎么吃都不心疼。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯干噎酸奶，B端切果NOW在用。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。500g一盒，早餐、下午茶都能用，一盒顶3杯。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。水果店、蛋糕店、酸奶店，后厨都在用这个。左下角，500g/1kg，顺丰。</div>
       <div class="parts">
         <div><b>钩子</b>一大桶，怎么吃都不心疼。</div>
-        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
+        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
         <div><b>性价比</b>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 不用买贵的，这一桶够吃半个月，每天几块钱。</div>
         <div><b>引导</b>左下角，500g/1kg，顺丰。</div>
       </div>
@@ -798,12 +871,12 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="badge est">约 7 秒</span>
         <span class="theme">B端</span>
       </div>
-      <div class="full">很多水果店用的就是这个。乐纯干噎酸奶。 一斤装更实惠。 左下角，选口味。</div>
+      <div class="full">很多水果店用的就是这个。乐纯干噎酸奶。 一斤装更实惠。 左下角，买一桶。</div>
       <div class="parts">
         <div><b>钩子</b>很多水果店用的就是这个。</div>
         <div><b>产品</b>乐纯干噎酸奶。</div>
         <div><b>性价比</b>一斤装更实惠。</div>
-        <div><b>引导</b>左下角，选口味。</div>
+        <div><b>引导</b>左下角，买一桶。</div>
       </div>
       <div class="shot">
         <b>画面建议</b>：操作台 / 连续出餐（中景）；一镜到底　<span class="hint">（截图来自参考文档，发布前替换为乐纯与切果NOW实拍；悬停放大 / 点击看大图）</span>
@@ -815,13 +888,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S8-05</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">8秒</span>
-        <span class="badge est">约 7 秒</span>
+        <span class="badge est">约 6 秒</span>
         <span class="theme">门店</span>
       </div>
-      <div class="full">盒马同款、切果NOW同款。十二年滤乳清，四倍牛乳。 够吃半个月。 今天下单，顺丰。</div>
+      <div class="full">盒马同款、切果NOW同款。四倍牛乳。 够吃半个月。 今天下单，顺丰。</div>
       <div class="parts">
         <div><b>钩子</b>盒马同款、切果NOW同款。</div>
-        <div><b>产品</b>十二年滤乳清，四倍牛乳。</div>
+        <div><b>产品</b>四倍牛乳。</div>
         <div><b>性价比</b>够吃半个月。</div>
         <div><b>引导</b>今天下单，顺丰。</div>
       </div>
@@ -1055,13 +1128,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S45-07</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 55 秒</span>
+        <span class="badge est">约 54 秒</span>
         <span class="theme">吃法</span>
       </div>
-      <div class="full">摆摊的、开水果店的，看这个。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。今年平安夜，送这个比送苹果强。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。左下角，先买一桶试试。</div>
+      <div class="full">摆摊的、开水果店的，看这个。整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。今年平安夜，送这个比送苹果强。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。左下角，先买一桶试试。</div>
       <div class="parts">
         <div><b>钩子</b>摆摊的、开水果店的，看这个。</div>
-        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
+        <div><b>产品</b>整块能切片，抹吐司、夹水果、做酸奶碗都可以。 倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
         <div><b>性价比</b>1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。</div>
         <div><b>引导</b>左下角，先买一桶试试。</div>
       </div>
@@ -1075,13 +1148,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S45-08</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 55 秒</span>
+        <span class="badge est">约 54 秒</span>
         <span class="theme">场景</span>
       </div>
-      <div class="full">500g能切6片，一片不到3块。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。盒马同款、切果NOW同款，用的都是乐纯。一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。摆摊的、开水果店的，这个能帮你算账。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。家里没货的，趁现在囤。</div>
+      <div class="full">500g能切6片，一片不到3块。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。盒马同款、切果NOW同款，用的都是乐纯。一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。摆摊的、开水果店的，这个能帮你算账。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。家里没货的，趁现在囤。</div>
       <div class="parts">
         <div><b>钩子</b>500g能切6片，一片不到3块。</div>
-        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。</div>
+        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。</div>
         <div><b>性价比</b>一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。</div>
         <div><b>引导</b>家里没货的，趁现在囤。</div>
       </div>
@@ -1095,13 +1168,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S45-09</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">45–60秒</span>
-        <span class="badge est">约 55 秒</span>
+        <span class="badge est">约 54 秒</span>
         <span class="theme">节点</span>
       </div>
-      <div class="full">我先说价格：一桶能做12份。乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯干噎酸奶，B端切果NOW在用。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。点击下方链接，算一笔账。</div>
+      <div class="full">我先说价格：一桶能做12份。乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯干噎酸奶，B端切果NOW在用。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。点击下方链接，算一笔账。</div>
       <div class="parts">
         <div><b>钩子</b>我先说价格：一桶能做12份。</div>
-        <div><b>产品</b>乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
+        <div><b>产品</b>乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
         <div><b>性价比</b>外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。</div>
         <div><b>引导</b>点击下方链接，算一笔账。</div>
       </div>
@@ -1195,13 +1268,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S60-04</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 74 秒</span>
+        <span class="badge est">约 73 秒</span>
         <span class="theme">B端</span>
       </div>
-      <div class="full">很多水果店用的就是这个。一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。盒马同款、切果NOW同款干噎，不是普通酸奶。办公室下午茶，别再点奶茶了，开盖就能吃。一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。吃起来像奶酪，没吃过的可以先来一桶试试。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。今年平安夜，送这个比送苹果强。想试的左下角，想批发的评论区打“批发”。</div>
+      <div class="full">很多水果店用的就是这个。一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。盒马同款、切果NOW同款干噎，不是普通酸奶。办公室下午茶，别再点奶茶了，开盖就能吃。一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。怕酸、怕稀、怕烧心的，这一口能嚼，空口吃也不反酸。吃起来像奶酪，没吃过的可以先来一桶试试。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。切果NOW同款、盒马同款，用的都是乐纯干噎酸奶。今年平安夜，送这个比送苹果强。想试的左下角，想批发的评论区打“批发”。</div>
       <div class="parts">
         <div><b>钩子</b>很多水果店用的就是这个。</div>
-        <div><b>产品</b>一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
+        <div><b>产品</b>一勺挖到底，水果、酸奶、果肉三层，口感很扎实。 整块能切片，抹吐司、夹水果、做酸奶碗都可以。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。</div>
         <div><b>性价比</b>一盒500g能切6片，算下来一片不到3块，比外面买酸奶夹便宜。 1kg大桶能做12份，怎么吃都不心疼，家里囤一桶够吃半个月。 一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。</div>
         <div><b>引导</b>想试的左下角，想批发的评论区打“批发”。</div>
       </div>
@@ -1235,13 +1308,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S60-06</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 73 秒</span>
+        <span class="badge est">约 72 秒</span>
         <span class="theme">性价比</span>
       </div>
-      <div class="full">想吃甜的又怕腻？试试这一碗。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。今年平安夜，送这个比送苹果强。一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。盒马同款、切果NOW同款，用的都是乐纯。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。左下角，先买一桶试试。</div>
+      <div class="full">想吃甜的又怕腻？试试这一碗。倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。乐纯给切果NOW等B端供同款干噎，门店现切水果用的就是它。今年平安夜，送这个比送苹果强。一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。下午三点想吃甜的，又怕奶茶太腻，这一碗刚好。我已经回购第三桶了，家里冰箱常备。想吃甜又怕腻的，来一勺这个，解馋又顶饱。吃起来像奶酪，没吃过的可以先来一桶试试。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。盒马同款、切果NOW同款，用的都是乐纯。早上来不及吃早餐，一勺酸奶一片吐司，5分钟搞定。左下角，先买一桶试试。</div>
       <div class="parts">
         <div><b>钩子</b>想吃甜的又怕腻？试试这一碗。</div>
-        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
+        <div><b>产品</b>倒出来是一整块，刀切下去没有气孔，空口吃像奶酪，还能嚼。 乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 门店现切的水果，加上乐纯的干噎酸奶，开盖即食，挖着吃超方便。</div>
         <div><b>性价比</b>一盒能抹6片、做3杯，同样一勺，在外面是甜品价，在家是早餐价。 外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。</div>
         <div><b>引导</b>左下角，先买一桶试试。</div>
       </div>
@@ -1255,13 +1328,13 @@ footer{padding:20px 36px 40px;color:#8a7a68;font-size:12px}
         <span class="id">S60-07</span>
         <span class="badge s">成交线</span>
         <span class="badge dur">60–90秒</span>
-        <span class="badge est">约 68 秒</span>
+        <span class="badge est">约 67 秒</span>
         <span class="theme">吃法</span>
       </div>
-      <div class="full">摆摊的、开水果店的，看这个。乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 不酸、不水、不烧心，空口吃或者抹吐司都行。盒马同款、切果NOW同款，用的都是乐纯。摆摊的、开水果店的，这个能帮你算账。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。乐纯干噎酸奶，B端切果NOW在用。水果店、蛋糕店、酸奶店，后厨都在用这个。家里没货的，趁现在囤。</div>
+      <div class="full">摆摊的、开水果店的，看这个。乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 不酸、不水、不烧心，空口吃或者抹吐司都行。盒马同款、切果NOW同款，用的都是乐纯。摆摊的、开水果店的，这个能帮你算账。外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。家里有小孩不爱喝酸奶的，拌点水果一分钟吃完。上次买了一桶，这次直接囤两桶。水果店、蛋糕店、酸奶店，后厨都在用这一桶。一桶很快见底：抹吐司、夹水果、做酸奶碗，换着吃。B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。乐纯干噎酸奶，B端切果NOW在用。水果店、蛋糕店、酸奶店，后厨都在用这个。家里没货的，趁现在囤。</div>
       <div class="parts">
         <div><b>钩子</b>摆摊的、开水果店的，看这个。</div>
-        <div><b>产品</b>乐纯做了十二年滤乳清酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 不酸、不水、不烧心，空口吃或者抹吐司都行。</div>
+        <div><b>产品</b>乐纯干噎酸奶，四倍牛乳、长时发酵、低温慢萃，约10g原生乳蛋白。 水果爆汁、酸奶扎实，一勺挖到底，像在吃果切版千层。 不酸、不水、不烧心，空口吃或者抹吐司都行。</div>
         <div><b>性价比</b>外卖点一碗切果NOW不便宜，在家复刻一碗更划算。 B端一桶能出几十份，一份成本几块钱，摆摊、水果店都能算得过账。 一桶顶外面6杯，算下来一杯不到5块。</div>
         <div><b>引导</b>家里没货的，趁现在囤。</div>
       </div>
@@ -2019,4 +2092,42 @@ apply();
   document.addEventListener('keydown',function(e){if(e.key==='Escape') lb.classList.remove('show');});
 })();
 </script>
-</body></html>
+<script>
+(function(){
+  var out=document.getElementById('msOut');
+  function current(){
+    var h=document.querySelector('input[name="ms_hook"]:checked');
+    var ps=[].slice.call(document.querySelectorAll('.ms_prod:checked')).map(function(x){return x.value});
+    var vs=[].slice.call(document.querySelectorAll('.ms_val:checked')).map(function(x){return x.value});
+    var c=document.querySelector('input[name="ms_cta"]:checked');
+    var parts=[]; if(h&&h.value) parts.push(h.value); parts=parts.concat(ps,vs); if(c&&c.value) parts.push(c.value);
+    return parts.join(' ');
+  }
+  function build(){
+    var text=current();
+    if(!text){out.innerHTML='<span class="hint">请至少选一句</span>';return;}
+    var sec=Math.round(text.length/5.5);
+    out.innerHTML='<div>'+text+'</div><div class="ms-meta">约 '+sec+' 秒 · '+text.length+' 字（按 5.5 字/秒）</div>';
+  }
+  document.getElementById('msBtn').addEventListener('click',build);
+  document.getElementById('msCopy').addEventListener('click',function(){
+    var text=current(); if(!text) return;
+    var done=function(){var b=document.getElementById('msCopy'); b.textContent='已复制'; setTimeout(function(){b.textContent='复制';},1200);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done);}
+    else {var ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done();}
+  });
+  document.querySelectorAll('.ms-preset').forEach(function(b){b.addEventListener('click',function(){
+    var n=b.dataset.ms;
+    var p=document.querySelectorAll('.ms_prod'), v=document.querySelectorAll('.ms_val');
+    var pc={8:0,30:2,45:3,60:6}[n]||0, vc={8:0,30:2,45:4,60:6}[n]||0;
+    p.forEach(function(x,i){x.checked=i<pc;}); v.forEach(function(x,i){x.checked=i<vc;});
+    var hk=document.querySelector('input[name="ms_hook"]'); if(hk) hk.checked=true;
+    var ctas=document.querySelectorAll('input[name="ms_cta"]');
+    if(n==='8'){ctas.forEach(function(x){x.checked=(x.value==='');});}
+    else{ctas.forEach(function(x,i){x.checked=(i===0);});}
+    build();
+  });});
+  document.querySelectorAll('#master input').forEach(function(x){x.addEventListener('change',build);});
+  build();
+})();
+</script></body></html>
