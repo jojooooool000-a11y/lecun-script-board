@@ -22,8 +22,8 @@ html,body{overflow:hidden}
 .srch-pop .r{display:flex;align-items:center;gap:8px;min-height:28px;padding:2px 7px;border-radius:4px;font-size:11px;cursor:pointer;color:var(--lc-ink)}
 .srch-pop .r:hover{background:var(--lc-hover)}
 .srch-pop .r em{font-style:normal;margin-left:auto;font-size:9px;color:var(--lc-ink-4);white-space:nowrap}
-.board{flex:1;min-height:0;display:grid;gap:3px;grid-template-columns:250px minmax(0,1fr) 270px 196px;grid-template-rows:96px 220px minmax(0,1fr);
- grid-template-areas:"strategy strategy duration duration" "banned banned duration duration" "work work work work"}
+.board{flex:1;min-height:0;display:grid;gap:3px;grid-template-columns:250px minmax(0,1fr) 270px 196px;grid-template-rows:96px 221px minmax(0,1fr);
+ grid-template-areas:"strategy strategy banned banned" "duration duration banned banned" "work work work work"}
 .lc-card{position:relative;min-height:0}
 #work{grid-area:work}#banned{grid-area:banned}#duration{grid-area:duration}
 #strategy{grid-area:strategy}
@@ -128,7 +128,7 @@ button.lrow:hover{background:var(--lc-hover)}
   .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none;grid-template-areas:none;grid-auto-rows:minmax(240px,auto)}
   #work,#banned,#strategy,#duration{grid-area:auto}
   #work{grid-column:1/-1;height:70vh;order:4}
-  #strategy{order:1}#banned{order:2}#duration{order:3}
+  #strategy{order:1}#duration{order:2}#banned{order:3}
   .lc-card{min-height:240px}
   .top{flex-wrap:wrap;height:auto;padding:4px 8px;gap:6px 10px}
   .dept{margin-left:0}
@@ -165,7 +165,13 @@ button.lrow:hover{background:var(--lc-hover)}
   <div class="lc-scroll">
     <table class="tbl"><thead><tr><th>不要写</th><th>改成</th></tr></thead><tbody><tr><td>减肥、减脂、燃脂、排毒、掉秤、轻断食</td><td>解馋、顶饱、轻食搭配</td></tr><tr><td>第一、最强、唯一、全网最好、绝对、100%</td><td>我常吃、我家常备、我自己更喜欢</td></tr><tr><td>无糖、0糖、无添加、0负担</td><td>不提；要看配料表就拍配料表</td></tr><tr><td>孕妇/儿童/老人都能放心喝</td><td>不做人群承诺</td></tr><tr><td>贬低、攀附其他品牌</td><td>只讲自己的体验</td></tr></tbody></table>
     <div class="note">原则：讲口感、质地、风味、成分事实、真实体验，不上升功效。</div>
-    <div class="note">拍摄禁区：水果氧化、酸奶融化、摆盘杂乱、私加配料、夸大分量、滤镜失真。</div>
+    <div class="note">拍摄禁区</div>
+    <table class="tbl"><tbody>
+      <tr><td>水果氧化发黑</td><td>酸奶融化过度</td></tr>
+      <tr><td>摆盘杂乱</td><td>私加配料</td></tr>
+      <tr><td>夸大分量</td><td>滤镜失真</td></tr>
+      <tr><td>颜色、质感失真</td><td>过度拉高饱和度</td></tr>
+    </tbody></table>
   </div>
 </section><section class="lc-card" id="duration"><header><span class="lc-title">时长组合建议</span><span class="hmeta">5.5 字/秒</span></header><div class="lc-scroll"><table class="tbl"><thead><tr><th style="width:72px">时长</th><th>组合</th><th>选句建议</th></tr></thead><tbody><tr><td>8s</td><td>钩子</td><td>单钩子约 3–4 秒；要到 8 秒加 1 句短产品</td></tr><tr><td>15s（补充）</td><td>钩子 + 产品 1 句 + 性价比 1 句 + 下单</td><td>1+1+1</td></tr><tr><td>30s（补充）</td><td>钩子 + 产品 2 句 + 性价比 2 句 + 下单</td><td>2+2+1</td></tr><tr><td>45–50s</td><td>钩子 + 产品 3–4 句 + 性价比 3–4 句 + 下单</td><td>只选产品/性价比一段会偏短；两段都上</td></tr><tr><td>60–90s</td><td>钩子 + 产品 6–7 句 + 性价比 6–7 句 + 下单</td><td>产品/性价比各选 6–7 句</td></tr></tbody></table></div></section><section class="lc-card" id="work">
   <header>
